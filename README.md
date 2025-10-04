@@ -1,6 +1,4 @@
-# 🌐 Browser MCP Agent
-
-https://github.com/user-attachments/assets/a01e09fa-131b-479a-8df3-2d1a61fd80f3
+#  Browser MCP Agent
 
 A Streamlit application that allows you to browse and interact with websites using natural language commands through the Model Context Protocol (MCP) and [MCP-Agent](https://github.com/lastmile-ai/mcp-agent) with Playwright integration.
 
